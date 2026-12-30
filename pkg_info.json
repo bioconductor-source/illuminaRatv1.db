@@ -1,0 +1,8 @@
+{
+  "filename": "illuminaRatv1.db_1.26.0.tar.gz",
+  "maintainer": "Mark Dunning <mark.dunning@cruk.cam.ac.uk>",
+  "package": "illuminaRatv1.db",
+  "source_ver": "src/contrib/illuminaRatv1.db_1.26.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/illuminaRatv1.db_1.26.0.tar.gz",
+  "version": "1.26.0"
+}
